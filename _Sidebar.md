@@ -1,0 +1,1 @@
+Every aspect of the library if covered in the sample here: https://github.com/apexlogic-public/AutoRest/tree/main/src/Sample
